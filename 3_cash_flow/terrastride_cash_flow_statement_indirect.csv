@@ -1,0 +1,25 @@
+Scenario,Section,Line_Item,Oct 2026,Nov 2026,Dec 2026,Jan 2027,Total,Line_Order
+Normal,Operating activities,Net income,74029.66,134988.19,94134.28,81299.34,384451.47,1
+Normal,Operating activities,(Increase) decrease in card payouts receivable,-1729.0,-3866.24,3113.98,-1093.21,-3574.47,2
+Normal,Operating activities,(Increase) decrease in prepaid inventory,0.0,0.0,0.0,0.0,0.0,3
+Normal,Operating activities,Net cash from operating activities,72300.66,131121.95,97248.26,80206.13,380877.0,4
+Normal,Investing activities,Net cash from investing activities,0.0,0.0,0.0,0.0,0.0,5
+Normal,Financing activities,Proceeds from line of credit,0.0,0.0,0.0,0.0,0.0,6
+Normal,Financing activities,Repayment of line of credit,0.0,0.0,0.0,0.0,0.0,7
+Normal,Financing activities,Net cash from financing activities,0.0,0.0,0.0,0.0,0.0,8
+Normal,Summary,Net change in cash,72300.66,131121.95,97248.26,80206.13,380877.0,9
+Normal,Summary,Cash at beginning of period,150000.0,222300.66,353422.61,450670.87,150000.0,10
+Normal,Summary,Cash at end of period,222300.66,353422.61,450670.87,530877.0,530877.0,11
+Normal,Supplemental disclosure,Interest and credit line fees paid,19.24,24.05,19.24,19.24,81.77,12
+Bad Harvest,Operating activities,Net income,73997.12,80198.58,68541.58,72443.04,295180.32,1
+Bad Harvest,Operating activities,(Increase) decrease in card payouts receivable,-1729.0,-1414.81,662.54,-662.55,-3143.82,2
+Bad Harvest,Operating activities,(Increase) decrease in prepaid inventory,-136500.0,52500.0,41650.0,40775.0,-1575.0,3
+Bad Harvest,Operating activities,Net cash from operating activities,-64231.88,131283.77,110854.12,112555.49,290461.5,4
+Bad Harvest,Investing activities,Net cash from investing activities,0.0,0.0,0.0,0.0,0.0,5
+Bad Harvest,Financing activities,Proceeds from line of credit,17815.25,0.0,0.0,0.0,17815.25,6
+Bad Harvest,Financing activities,Repayment of line of credit,-17815.25,0.0,0.0,0.0,-17815.25,7
+Bad Harvest,Financing activities,Net cash from financing activities,0.0,0.0,0.0,0.0,0.0,8
+Bad Harvest,Summary,Net change in cash,-64231.88,131283.77,110854.12,112555.49,290461.5,9
+Bad Harvest,Summary,Cash at beginning of period,150000.0,85768.12,217051.89,327906.01,150000.0,10
+Bad Harvest,Summary,Cash at end of period,85768.12,217051.89,327906.01,440461.5,440461.5,11
+Bad Harvest,Supplemental disclosure,Interest and credit line fees paid,51.78,24.05,19.24,19.24,114.31,12

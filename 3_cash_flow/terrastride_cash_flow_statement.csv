@@ -1,0 +1,33 @@
+Scenario,Section,Line_Item,Oct 2026,Nov 2026,Dec 2026,Jan 2027,Total,Line_Order
+Normal,Operating activities,Cash received from customers,252186.65,453448.16,326453.15,279369.87,1311457.83,1
+Normal,Operating activities,Card processing fees paid,-7940.45,-14285.06,-10285.2,-8801.8,-41312.51,2
+Normal,Operating activities,Cash paid to suppliers,-109044.0,-198692.0,-140400.0,-121836.0,-569972.0,3
+Normal,Operating activities,Supplier prepayment (Ananatex),0.0,0.0,0.0,0.0,0.0,4
+Normal,Operating activities,Shipping and fulfillment paid,-20970.0,-38210.0,-27000.0,-23430.0,-109610.0,5
+Normal,Operating activities,Marketing paid,-21912.3,-46115.1,-31500.45,-25076.7,-124604.55,6
+Normal,Operating activities,Operating expenses paid,-20000.0,-25000.0,-20000.0,-20000.0,-85000.0,7
+Normal,Operating activities,Interest and credit line fees paid,-19.24,-24.05,-19.24,-19.24,-81.77,8
+Normal,Operating activities,Net cash from operating activities,72300.66,131121.95,97248.26,80206.13,380877.0,9
+Normal,Investing activities,Net cash from investing activities,0.0,0.0,0.0,0.0,0.0,10
+Normal,Financing activities,Proceeds from line of credit,0.0,0.0,0.0,0.0,0.0,11
+Normal,Financing activities,Repayment of line of credit,0.0,0.0,0.0,0.0,0.0,12
+Normal,Financing activities,Net cash from financing activities,0.0,0.0,0.0,0.0,0.0,13
+Normal,Summary,Net change in cash,72300.66,131121.95,97248.26,80206.13,380877.0,14
+Normal,Summary,Cash at beginning of period,150000.0,222300.66,353422.61,450670.87,150000.0,15
+Normal,Summary,Cash at end of period,222300.66,353422.61,450670.87,530877.0,530877.0,16
+Bad Harvest,Operating activities,Cash received from customers,252186.65,357691.08,285612.29,278258.2,1173748.22,1
+Bad Harvest,Operating activities,Card processing fees paid,-7940.45,-11268.16,-8998.48,-8766.77,-36973.86,2
+Bad Harvest,Operating activities,Cash paid to suppliers,-109044.0,-114000.0,-90440.0,-88540.0,-402024.0,3
+Bad Harvest,Operating activities,Supplier prepayment (Ananatex),-136500.0,0.0,0.0,0.0,-136500.0,4
+Bad Harvest,Operating activities,Shipping and fulfillment paid,-20970.0,-30000.0,-23800.0,-23300.0,-98070.0,5
+Bad Harvest,Operating activities,Marketing paid,-21912.3,-46115.1,-31500.45,-25076.7,-124604.55,6
+Bad Harvest,Operating activities,Operating expenses paid,-20000.0,-25000.0,-20000.0,-20000.0,-85000.0,7
+Bad Harvest,Operating activities,Interest and credit line fees paid,-51.78,-24.05,-19.24,-19.24,-114.31,8
+Bad Harvest,Operating activities,Net cash from operating activities,-64231.88,131283.77,110854.12,112555.49,290461.5,9
+Bad Harvest,Investing activities,Net cash from investing activities,0.0,0.0,0.0,0.0,0.0,10
+Bad Harvest,Financing activities,Proceeds from line of credit,17815.25,0.0,0.0,0.0,17815.25,11
+Bad Harvest,Financing activities,Repayment of line of credit,-17815.25,0.0,0.0,0.0,-17815.25,12
+Bad Harvest,Financing activities,Net cash from financing activities,0.0,0.0,0.0,0.0,0.0,13
+Bad Harvest,Summary,Net change in cash,-64231.88,131283.77,110854.12,112555.49,290461.5,14
+Bad Harvest,Summary,Cash at beginning of period,150000.0,85768.12,217051.89,327906.01,150000.0,15
+Bad Harvest,Summary,Cash at end of period,85768.12,217051.89,327906.01,440461.5,440461.5,16
